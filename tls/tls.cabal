@@ -131,7 +131,7 @@ library
         data-default,
         ech-config,
         hpke,
-        memory >=0.18 && <0.19,
+        ram,
         mlkem,
         mtl >=2.2 && <2.4,
         network >=3.1,
