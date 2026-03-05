@@ -4,6 +4,13 @@ packages:
   ech-config
   debug
   test-scripts
+  ../ram
+  ../crypton
+  ../crypton-x509-1.8.0
+  ../crypton-x509-validation-1.8.0
+  ../hpke-0.0.0
+  ../crypto-token-0.1.2
+  ../mlkem-0.1.1.0
 
 test-show-details: direct
 
